@@ -1,0 +1,854 @@
+{
+  "protocol": "Paired synthetic comparison; common all-injection labels, separately spike-only after excluding rule-injection rows. No labels used during fitting. Heuristic fixed before running new seeds. Clean runs report alerts, not precision.",
+  "environment": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0"
+  },
+  "results": [
+    {
+      "dataset": "Retail transactions",
+      "seed": 307,
+      "rows": 1002,
+      "label_count": 9,
+      "spike_count": 3,
+      "seconds": 0.3522,
+      "reconciles": true,
+      "rules": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "tp": 6,
+        "fp": 0,
+        "fn": 3
+      },
+      "iqr": {
+        "precision": 0.3,
+        "recall": 0.3333333333333333,
+        "f1": 0.3157894736842105,
+        "tp": 3,
+        "fp": 7,
+        "fn": 6
+      },
+      "legacy_ml": {
+        "precision": 0.15,
+        "recall": 0.3333333333333333,
+        "f1": 0.20689655172413793,
+        "tp": 3,
+        "fp": 17,
+        "fn": 6
+      },
+      "gated_ml": {
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1": 0.5,
+        "tp": 3,
+        "fp": 0,
+        "fn": 6
+      },
+      "legacy_combined": {
+        "precision": 0.34615384615384615,
+        "recall": 1.0,
+        "f1": 0.5142857142857142,
+        "tp": 9,
+        "fp": 17,
+        "fn": 0
+      },
+      "gated_combined": {
+        "precision": 0.5625,
+        "recall": 1.0,
+        "f1": 0.72,
+        "tp": 9,
+        "fp": 7,
+        "fn": 0
+      },
+      "priority": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      "spike_only": {
+        "legacy_ml": {
+          "precision": 0.15,
+          "recall": 1.0,
+          "f1": 0.2608695652173913,
+          "tp": 3,
+          "fp": 17,
+          "fn": 0
+        },
+        "gated_ml": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    },
+    {
+      "dataset": "Retail transactions",
+      "seed": 419,
+      "rows": 1002,
+      "label_count": 9,
+      "spike_count": 3,
+      "seconds": 0.182,
+      "reconciles": true,
+      "rules": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "tp": 6,
+        "fp": 0,
+        "fn": 3
+      },
+      "iqr": {
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "f1": 0.4,
+        "tp": 3,
+        "fp": 3,
+        "fn": 6
+      },
+      "legacy_ml": {
+        "precision": 0.15,
+        "recall": 0.3333333333333333,
+        "f1": 0.20689655172413793,
+        "tp": 3,
+        "fp": 17,
+        "fn": 6
+      },
+      "gated_ml": {
+        "precision": 1.0,
+        "recall": 0.2222222222222222,
+        "f1": 0.3636363636363636,
+        "tp": 2,
+        "fp": 0,
+        "fn": 7
+      },
+      "legacy_combined": {
+        "precision": 0.34615384615384615,
+        "recall": 1.0,
+        "f1": 0.5142857142857142,
+        "tp": 9,
+        "fp": 17,
+        "fn": 0
+      },
+      "gated_combined": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571428571428571,
+        "tp": 9,
+        "fp": 3,
+        "fn": 0
+      },
+      "priority": {
+        "precision": 1.0,
+        "recall": 0.8888888888888888,
+        "f1": 0.9411764705882353,
+        "tp": 8,
+        "fp": 0,
+        "fn": 1
+      },
+      "spike_only": {
+        "legacy_ml": {
+          "precision": 0.15,
+          "recall": 1.0,
+          "f1": 0.2608695652173913,
+          "tp": 3,
+          "fp": 17,
+          "fn": 0
+        },
+        "gated_ml": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "dataset": "Retail transactions",
+      "seed": 523,
+      "rows": 10002,
+      "label_count": 36,
+      "spike_count": 30,
+      "seconds": 0.3734,
+      "reconciles": true,
+      "rules": {
+        "precision": 1.0,
+        "recall": 0.16666666666666666,
+        "f1": 0.2857142857142857,
+        "tp": 6,
+        "fp": 0,
+        "fn": 30
+      },
+      "iqr": {
+        "precision": 0.2839506172839506,
+        "recall": 0.6388888888888888,
+        "f1": 0.39316239316239315,
+        "tp": 23,
+        "fp": 58,
+        "fn": 13
+      },
+      "legacy_ml": {
+        "precision": 0.14893617021276595,
+        "recall": 0.7777777777777778,
+        "f1": 0.25,
+        "tp": 28,
+        "fp": 160,
+        "fn": 8
+      },
+      "gated_ml": {
+        "precision": 1.0,
+        "recall": 0.6111111111111112,
+        "f1": 0.7586206896551725,
+        "tp": 22,
+        "fp": 0,
+        "fn": 14
+      },
+      "legacy_combined": {
+        "precision": 0.17525773195876287,
+        "recall": 0.9444444444444444,
+        "f1": 0.29565217391304344,
+        "tp": 34,
+        "fp": 160,
+        "fn": 2
+      },
+      "gated_combined": {
+        "precision": 0.34831460674157305,
+        "recall": 0.8611111111111112,
+        "f1": 0.496,
+        "tp": 31,
+        "fp": 58,
+        "fn": 5
+      },
+      "priority": {
+        "precision": 1.0,
+        "recall": 0.7777777777777778,
+        "f1": 0.8750000000000001,
+        "tp": 28,
+        "fp": 0,
+        "fn": 8
+      },
+      "spike_only": {
+        "legacy_ml": {
+          "precision": 0.14893617021276595,
+          "recall": 0.9333333333333333,
+          "f1": 0.25688073394495414,
+          "tp": 28,
+          "fp": 160,
+          "fn": 2
+        },
+        "gated_ml": {
+          "precision": 1.0,
+          "recall": 0.7333333333333333,
+          "f1": 0.846153846153846,
+          "tp": 22,
+          "fp": 0,
+          "fn": 8
+        }
+      }
+    },
+    {
+      "dataset": "Financial transactions",
+      "seed": 307,
+      "rows": 1002,
+      "label_count": 9,
+      "spike_count": 3,
+      "seconds": 0.2072,
+      "reconciles": true,
+      "rules": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "tp": 6,
+        "fp": 0,
+        "fn": 3
+      },
+      "iqr": {
+        "precision": 0.06779661016949153,
+        "recall": 0.4444444444444444,
+        "f1": 0.1176470588235294,
+        "tp": 4,
+        "fp": 55,
+        "fn": 5
+      },
+      "legacy_ml": {
+        "precision": 0.19047619047619047,
+        "recall": 0.4444444444444444,
+        "f1": 0.26666666666666666,
+        "tp": 4,
+        "fp": 17,
+        "fn": 5
+      },
+      "gated_ml": {
+        "precision": 0.25,
+        "recall": 0.3333333333333333,
+        "f1": 0.28571428571428575,
+        "tp": 3,
+        "fp": 9,
+        "fn": 6
+      },
+      "legacy_combined": {
+        "precision": 0.140625,
+        "recall": 1.0,
+        "f1": 0.2465753424657534,
+        "tp": 9,
+        "fp": 55,
+        "fn": 0
+      },
+      "gated_combined": {
+        "precision": 0.140625,
+        "recall": 1.0,
+        "f1": 0.2465753424657534,
+        "tp": 9,
+        "fp": 55,
+        "fn": 0
+      },
+      "priority": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "tp": 9,
+        "fp": 9,
+        "fn": 0
+      },
+      "spike_only": {
+        "legacy_ml": {
+          "precision": 0.15,
+          "recall": 1.0,
+          "f1": 0.2608695652173913,
+          "tp": 3,
+          "fp": 17,
+          "fn": 0
+        },
+        "gated_ml": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "tp": 3,
+          "fp": 9,
+          "fn": 0
+        }
+      }
+    },
+    {
+      "dataset": "Financial transactions",
+      "seed": 419,
+      "rows": 1002,
+      "label_count": 9,
+      "spike_count": 3,
+      "seconds": 0.1718,
+      "reconciles": true,
+      "rules": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "tp": 6,
+        "fp": 0,
+        "fn": 3
+      },
+      "iqr": {
+        "precision": 0.07407407407407407,
+        "recall": 0.4444444444444444,
+        "f1": 0.12698412698412698,
+        "tp": 4,
+        "fp": 50,
+        "fn": 5
+      },
+      "legacy_ml": {
+        "precision": 0.14285714285714285,
+        "recall": 0.3333333333333333,
+        "f1": 0.2,
+        "tp": 3,
+        "fp": 18,
+        "fn": 6
+      },
+      "gated_ml": {
+        "precision": 0.42857142857142855,
+        "recall": 0.3333333333333333,
+        "f1": 0.375,
+        "tp": 3,
+        "fp": 4,
+        "fn": 6
+      },
+      "legacy_combined": {
+        "precision": 0.15254237288135594,
+        "recall": 1.0,
+        "f1": 0.2647058823529412,
+        "tp": 9,
+        "fp": 50,
+        "fn": 0
+      },
+      "gated_combined": {
+        "precision": 0.15254237288135594,
+        "recall": 1.0,
+        "f1": 0.2647058823529412,
+        "tp": 9,
+        "fp": 50,
+        "fn": 0
+      },
+      "priority": {
+        "precision": 0.6923076923076923,
+        "recall": 1.0,
+        "f1": 0.8181818181818181,
+        "tp": 9,
+        "fp": 4,
+        "fn": 0
+      },
+      "spike_only": {
+        "legacy_ml": {
+          "precision": 0.14285714285714285,
+          "recall": 1.0,
+          "f1": 0.25,
+          "tp": 3,
+          "fp": 18,
+          "fn": 0
+        },
+        "gated_ml": {
+          "precision": 0.42857142857142855,
+          "recall": 1.0,
+          "f1": 0.6,
+          "tp": 3,
+          "fp": 4,
+          "fn": 0
+        }
+      }
+    },
+    {
+      "dataset": "Financial transactions",
+      "seed": 523,
+      "rows": 10002,
+      "label_count": 36,
+      "spike_count": 30,
+      "seconds": 0.4605,
+      "reconciles": true,
+      "rules": {
+        "precision": 1.0,
+        "recall": 0.16666666666666666,
+        "f1": 0.2857142857142857,
+        "tp": 6,
+        "fp": 0,
+        "fn": 30
+      },
+      "iqr": {
+        "precision": 0.06224899598393574,
+        "recall": 0.8611111111111112,
+        "f1": 0.11610486891385768,
+        "tp": 31,
+        "fp": 467,
+        "fn": 5
+      },
+      "legacy_ml": {
+        "precision": 0.13432835820895522,
+        "recall": 0.75,
+        "f1": 0.2278481012658228,
+        "tp": 27,
+        "fp": 174,
+        "fn": 9
+      },
+      "gated_ml": {
+        "precision": 0.31645569620253167,
+        "recall": 0.6944444444444444,
+        "f1": 0.4347826086956521,
+        "tp": 25,
+        "fp": 54,
+        "fn": 11
+      },
+      "legacy_combined": {
+        "precision": 0.07157057654075547,
+        "recall": 1.0,
+        "f1": 0.13358070500927643,
+        "tp": 36,
+        "fp": 467,
+        "fn": 0
+      },
+      "gated_combined": {
+        "precision": 0.07157057654075547,
+        "recall": 1.0,
+        "f1": 0.13358070500927643,
+        "tp": 36,
+        "fp": 467,
+        "fn": 0
+      },
+      "priority": {
+        "precision": 0.36470588235294116,
+        "recall": 0.8611111111111112,
+        "f1": 0.512396694214876,
+        "tp": 31,
+        "fp": 54,
+        "fn": 5
+      },
+      "spike_only": {
+        "legacy_ml": {
+          "precision": 0.13432835820895522,
+          "recall": 0.9,
+          "f1": 0.23376623376623376,
+          "tp": 27,
+          "fp": 174,
+          "fn": 3
+        },
+        "gated_ml": {
+          "precision": 0.31645569620253167,
+          "recall": 0.8333333333333334,
+          "f1": 0.4587155963302753,
+          "tp": 25,
+          "fp": 54,
+          "fn": 5
+        }
+      }
+    },
+    {
+      "dataset": "Public statistics",
+      "seed": 307,
+      "rows": 1002,
+      "label_count": 9,
+      "spike_count": 3,
+      "seconds": 0.1827,
+      "reconciles": true,
+      "rules": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "tp": 6,
+        "fp": 0,
+        "fn": 3
+      },
+      "iqr": {
+        "precision": 1.0,
+        "recall": 0.2222222222222222,
+        "f1": 0.3636363636363636,
+        "tp": 2,
+        "fp": 0,
+        "fn": 7
+      },
+      "legacy_ml": {
+        "precision": 0.09523809523809523,
+        "recall": 0.2222222222222222,
+        "f1": 0.13333333333333333,
+        "tp": 2,
+        "fp": 19,
+        "fn": 7
+      },
+      "gated_ml": {
+        "precision": 1.0,
+        "recall": 0.2222222222222222,
+        "f1": 0.3636363636363636,
+        "tp": 2,
+        "fp": 0,
+        "fn": 7
+      },
+      "legacy_combined": {
+        "precision": 0.2962962962962963,
+        "recall": 0.8888888888888888,
+        "f1": 0.4444444444444444,
+        "tp": 8,
+        "fp": 19,
+        "fn": 1
+      },
+      "gated_combined": {
+        "precision": 1.0,
+        "recall": 0.8888888888888888,
+        "f1": 0.9411764705882353,
+        "tp": 8,
+        "fp": 0,
+        "fn": 1
+      },
+      "priority": {
+        "precision": 1.0,
+        "recall": 0.8888888888888888,
+        "f1": 0.9411764705882353,
+        "tp": 8,
+        "fp": 0,
+        "fn": 1
+      },
+      "spike_only": {
+        "legacy_ml": {
+          "precision": 0.09523809523809523,
+          "recall": 0.6666666666666666,
+          "f1": 0.16666666666666666,
+          "tp": 2,
+          "fp": 19,
+          "fn": 1
+        },
+        "gated_ml": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "dataset": "Public statistics",
+      "seed": 419,
+      "rows": 1002,
+      "label_count": 9,
+      "spike_count": 3,
+      "seconds": 0.2283,
+      "reconciles": true,
+      "rules": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "tp": 6,
+        "fp": 0,
+        "fn": 3
+      },
+      "iqr": {
+        "precision": 1.0,
+        "recall": 0.2222222222222222,
+        "f1": 0.3636363636363636,
+        "tp": 2,
+        "fp": 0,
+        "fn": 7
+      },
+      "legacy_ml": {
+        "precision": 0.14285714285714285,
+        "recall": 0.3333333333333333,
+        "f1": 0.2,
+        "tp": 3,
+        "fp": 18,
+        "fn": 6
+      },
+      "gated_ml": {
+        "precision": 1.0,
+        "recall": 0.2222222222222222,
+        "f1": 0.3636363636363636,
+        "tp": 2,
+        "fp": 0,
+        "fn": 7
+      },
+      "legacy_combined": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "tp": 9,
+        "fp": 18,
+        "fn": 0
+      },
+      "gated_combined": {
+        "precision": 1.0,
+        "recall": 0.8888888888888888,
+        "f1": 0.9411764705882353,
+        "tp": 8,
+        "fp": 0,
+        "fn": 1
+      },
+      "priority": {
+        "precision": 1.0,
+        "recall": 0.8888888888888888,
+        "f1": 0.9411764705882353,
+        "tp": 8,
+        "fp": 0,
+        "fn": 1
+      },
+      "spike_only": {
+        "legacy_ml": {
+          "precision": 0.14285714285714285,
+          "recall": 1.0,
+          "f1": 0.25,
+          "tp": 3,
+          "fp": 18,
+          "fn": 0
+        },
+        "gated_ml": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "dataset": "Public statistics",
+      "seed": 523,
+      "rows": 10002,
+      "label_count": 36,
+      "spike_count": 30,
+      "seconds": 0.3556,
+      "reconciles": true,
+      "rules": {
+        "precision": 1.0,
+        "recall": 0.16666666666666666,
+        "f1": 0.2857142857142857,
+        "tp": 6,
+        "fp": 0,
+        "fn": 30
+      },
+      "iqr": {
+        "precision": 1.0,
+        "recall": 0.7777777777777778,
+        "f1": 0.8750000000000001,
+        "tp": 28,
+        "fp": 0,
+        "fn": 8
+      },
+      "legacy_ml": {
+        "precision": 0.13930348258706468,
+        "recall": 0.7777777777777778,
+        "f1": 0.23628691983122363,
+        "tp": 28,
+        "fp": 173,
+        "fn": 8
+      },
+      "gated_ml": {
+        "precision": 1.0,
+        "recall": 0.6111111111111112,
+        "f1": 0.7586206896551725,
+        "tp": 22,
+        "fp": 0,
+        "fn": 14
+      },
+      "legacy_combined": {
+        "precision": 0.1642512077294686,
+        "recall": 0.9444444444444444,
+        "f1": 0.27983539094650206,
+        "tp": 34,
+        "fp": 173,
+        "fn": 2
+      },
+      "gated_combined": {
+        "precision": 1.0,
+        "recall": 0.9444444444444444,
+        "f1": 0.9714285714285714,
+        "tp": 34,
+        "fp": 0,
+        "fn": 2
+      },
+      "priority": {
+        "precision": 1.0,
+        "recall": 0.7777777777777778,
+        "f1": 0.8750000000000001,
+        "tp": 28,
+        "fp": 0,
+        "fn": 8
+      },
+      "spike_only": {
+        "legacy_ml": {
+          "precision": 0.13930348258706468,
+          "recall": 0.9333333333333333,
+          "f1": 0.24242424242424243,
+          "tp": 28,
+          "fp": 173,
+          "fn": 2
+        },
+        "gated_ml": {
+          "precision": 1.0,
+          "recall": 0.7333333333333333,
+          "f1": 0.846153846153846,
+          "tp": 22,
+          "fp": 0,
+          "fn": 8
+        }
+      }
+    }
+  ],
+  "micro": {
+    "rules": {
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1": 0.5,
+      "tp": 54,
+      "fp": 0,
+      "fn": 108
+    },
+    "iqr": {
+      "precision": 0.13513513513513514,
+      "recall": 0.6172839506172839,
+      "f1": 0.22172949002217293,
+      "tp": 100,
+      "fp": 640,
+      "fn": 62
+    },
+    "legacy_ml": {
+      "precision": 0.14145658263305322,
+      "recall": 0.6234567901234568,
+      "f1": 0.23059360730593606,
+      "tp": 101,
+      "fp": 613,
+      "fn": 61
+    },
+    "gated_ml": {
+      "precision": 0.5562913907284768,
+      "recall": 0.5185185185185185,
+      "f1": 0.536741214057508,
+      "tp": 84,
+      "fp": 67,
+      "fn": 78
+    },
+    "legacy_combined": {
+      "precision": 0.13857016769638128,
+      "recall": 0.9691358024691358,
+      "f1": 0.24247104247104248,
+      "tp": 157,
+      "fp": 976,
+      "fn": 5
+    },
+    "gated_combined": {
+      "precision": 0.19293820933165196,
+      "recall": 0.9444444444444444,
+      "f1": 0.32041884816753924,
+      "tp": 153,
+      "fp": 640,
+      "fn": 9
+    },
+    "priority": {
+      "precision": 0.6731707317073171,
+      "recall": 0.8518518518518519,
+      "f1": 0.7520435967302453,
+      "tp": 138,
+      "fp": 67,
+      "fn": 24
+    }
+  },
+  "spike_micro": {
+    "legacy_ml": {
+      "precision": 0.1402524544179523,
+      "recall": 0.9259259259259259,
+      "f1": 0.243605359317905,
+      "tp": 100,
+      "fp": 613,
+      "fn": 8
+    },
+    "gated_ml": {
+      "precision": 0.5562913907284768,
+      "recall": 0.7777777777777778,
+      "f1": 0.6486486486486486,
+      "tp": 84,
+      "fp": 67,
+      "fn": 24
+    }
+  },
+  "clean": [
+    {
+      "dataset": "Retail transactions",
+      "rows": 1000,
+      "legacy_ml_alerts": 20,
+      "gated_ml_alerts": 0
+    },
+    {
+      "dataset": "Financial transactions",
+      "rows": 1000,
+      "legacy_ml_alerts": 20,
+      "gated_ml_alerts": 7
+    },
+    {
+      "dataset": "Public statistics",
+      "rows": 1000,
+      "legacy_ml_alerts": 20,
+      "gated_ml_alerts": 0
+    }
+  ]
+}

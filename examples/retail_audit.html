@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>DataGuard audit</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:#132c40;font:16px/1.55 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:36px 22px}header{border-radius:18px;background:#102a3d;color:white;padding:28px}header p{color:#c7dfdf}h1,h2,h3,p{margin:0 0 10px}h1{font-size:32px}h2{margin:32px 0 14px}small{color:#436172}.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px;margin:18px 0}.tile,article,.table{background:white;border:1px solid #d9e3ea;border-radius:12px;padding:16px}strong{display:block;font-size:23px;font-variant-numeric:tabular-nums}article{margin-bottom:12px}.heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}.heading span{background:#e0f3ee;color:#16594d;padding:3px 10px;border-radius:8px;font-size:13px}.positions{overflow-wrap:anywhere}summary{cursor:pointer;color:#16594d}.table{overflow-x:auto}table{border-collapse:collapse;width:100%;text-align:left}th,td{padding:12px;border-bottom:1px solid #d9e3ea;white-space:normal}th{background:#edf4f6}footer{margin:24px 0;color:#436172}@media print{body{background:white}main{padding:0}article,.tile{break-inside:avoid}header{color:#132c40;background:white}header p{color:#132c40}}
+</style></head><body><main><header><h1>DataGuard | Audit report</h1><p>Metric: revenue · 1,002 records · 6 finding categories</p></header>
+<div class="tiles"><div class="tile"><small>Original total</small><strong>239,553.00</strong></div><div class="tile"><small>Scenario total</small><strong>215,001.00</strong></div><div class="tile"><small>Change</small><strong>-24,552.00</strong></div><div class="tile"><small>Rows excluded</small><strong>3</strong></div></div><p>Scenario only. Original data preserved. Non-numeric metric values are omitted from totals. Review assumptions before acting.</p>
+<h2>Decision impact breakdown</h2><div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>finding</th>
+      <th>change</th>
+      <th>scenario_total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Duplicate records</td>
+      <td>-476.00</td>
+      <td>239,077.00</td>
+    </tr>
+    <tr>
+      <td>Invalid or out-of-period dates</td>
+      <td>-136.00</td>
+      <td>238,941.00</td>
+    </tr>
+    <tr>
+      <td>Revenue arithmetic mismatch</td>
+      <td>-23,940.00</td>
+      <td>215,001.00</td>
+    </tr>
+  </tbody>
+</table></div><h2>Evidence and review actions</h2><article><div class="heading"><h3>Missing values</h3><span>Review · 1 rows</span></div><p>Required context may be incomplete; verify missing cells.</p><p><b>Review only</b> · review</p><details><summary>Evidence: zero-based row positions</summary><p class="positions">30</p></details></article><article><div class="heading"><h3>Duplicate records</h3><span>High · 2 rows</span></div><p>Identical rows after the first occurrence; confirm repeated events are not legitimate.</p><p><b>Selected for simulation</b> · exclude</p><details><summary>Evidence: zero-based row positions</summary><p class="positions">1000, 1001</p></details></article><article><div class="heading"><h3>Invalid or out-of-period dates</h3><span>High · 1 rows</span></div><p>Date cannot be parsed or falls outside the selected UTC reporting year.</p><p><b>Selected for simulation</b> · exclude</p><details><summary>Evidence: zero-based row positions</summary><p class="positions">10</p></details></article><article><div class="heading"><h3>Statistical outliers</h3><span>Review · 15 rows</span></div><p>Outside 1.5 × IQR fences; unusual does not mean incorrect.</p><p><b>Review only</b> · review</p><details><summary>Evidence: zero-based row positions</summary><p class="positions">5, 20, 36, 66, 80, 303, 388, 420, 447, 529, 648, 750, 796, 809, 827</p></details></article><article><div class="heading"><h3>Revenue arithmetic mismatch</h3><span>High · 1 rows</span></div><p>Assumes revenue equals quantity × unit price, without discounts or taxes.</p><p><b>Selected for simulation</b> · recalculate</p><details><summary>Evidence: zero-based row positions</summary><p class="positions">20</p></details></article><article><div class="heading"><h3>ML anomalies</h3><span>Review · 1 rows</span></div><p>Isolation Forest candidate corroborated by a robust feature deviation (≥6 scaled MAD/IQR units); review only.</p><p><b>Review only</b> · review</p><details><summary>Evidence: zero-based row positions</summary><p class="positions">20</p><p><b>Corroborating features (row: columns):</b> 20: revenue</p></details></article><footer>DataGuard v1.1 · Incremental effects use exclusion-first order. Anomalies are not confirmed errors.</footer></main></body></html>
